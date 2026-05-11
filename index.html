@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AtlasMind | AI Study Planner</title>
+  <meta name="description" content="AtlasMind is an AI-powered study planner that helps students organize deadlines, classes, goals, and weekly focus routines." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="header" id="top">
+      <nav class="navbar" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="AtlasMind home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" role="img">
+              <path d="M14.8 4.4c-3.2 0-5.8 2.4-6 5.5A5.9 5.9 0 0 0 4 15.7c0 2.3 1.3 4.4 3.2 5.4.3 3 2.9 5.3 6 5.3 1.4 0 2.7-.5 3.8-1.3a6.1 6.1 0 0 0 9.8-4.9c1.9-1 3.2-3 3.2-5.4 0-3-2.2-5.5-5-6A6 6 0 0 0 19.3 4a5.8 5.8 0 0 0-4.5.4Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M11.4 11.2h4.1m-4.1 5.2H18m-6.6 5.1h4.7m5.1-10.3h-4.1m4.1 5.2h-3.2m3.2 5.1h-4.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span>AtlasMind</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Open menu</span>
+        </button>
+
+        <div class="nav-menu" id="nav-menu">
+          <a href="#features">Features</a>
+          <a href="#workflow">How It Works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#reviews">Reviews</a>
+        </div>
+
+        <a class="nav-cta" href="#pricing">Start Free</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-pad">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">AI study planning for modern students</p>
+          <h1>Study smarter with your AI planning companion</h1>
+          <p class="hero-text">AtlasMind turns deadlines, classes, and goals into a clear weekly plan so students can focus without feeling overwhelmed.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pricing">Start Free</a>
+            <a class="btn btn-secondary" href="#demo">Watch Demo <span aria-hidden="true">▶</span></a>
+          </div>
+        </div>
+
+        <div class="dashboard-wrap reveal" id="demo" aria-label="AtlasMind dashboard preview">
+          <div class="dashboard-card glass-card">
+            <div class="dash-topbar">
+              <div class="dash-title">
+                <span class="small-logo">✦</span>
+                <strong>Dashboard</strong>
+              </div>
+              <div class="search-pill">Search tasks...</div>
+              <div class="avatar">A</div>
+            </div>
+
+            <div class="dash-grid">
+              <aside class="dash-sidebar" aria-hidden="true">
+                <span class="active-dot"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </aside>
+
+              <div class="task-panel mini-card">
+                <div class="panel-heading">My Tasks</div>
+                <div class="task-item priority-high"><span></span><p>Bio lab report</p><small>Today</small></div>
+                <div class="task-item priority-mid"><span></span><p>History essay outline</p><small>Wed</small></div>
+                <div class="task-item priority-low"><span></span><p>Math problem set</p><small>Fri</small></div>
+                <div class="task-item"><span></span><p>Physics review</p><small>Sun</small></div>
+              </div>
+
+              <div class="calendar-panel mini-card">
+                <div class="panel-heading split-heading"><span>Calendar View</span><small>October</small></div>
+                <div class="calendar-grid" aria-hidden="true">
+                  <span></span><span></span><span></span><span class="busy blue">Quiz</span><span></span><span></span><span></span>
+                  <span></span><span class="busy green">Study</span><span></span><span></span><span class="busy pink">Essay</span><span></span><span></span>
+                  <span></span><span></span><span class="busy lavender">Lab</span><span></span><span></span><span class="busy blue">Review</span><span></span>
+                </div>
+              </div>
+
+              <div class="ai-panel mini-card">
+                <div class="panel-heading">AI Suggestions</div>
+                <div class="suggestion-card"><strong>Focus on Chemistry</strong><span>Move 30 minutes from Friday to Tuesday.</span></div>
+                <div class="suggestion-card"><strong>Review weak topics</strong><span>Practice 12 algebra problems tonight.</span></div>
+                <button class="tiny-btn">Apply Plan</button>
+              </div>
+
+              <div class="progress-panel mini-card">
+                <div class="panel-heading">Progress Dashboard</div>
+                <div class="bars" aria-hidden="true"><span style="height:38%"></span><span style="height:52%"></span><span style="height:64%"></span><span style="height:79%"></span><span style="height:88%"></span></div>
+              </div>
+
+              <div class="score-panel mini-card">
+                <div class="panel-heading">Focus Score</div>
+                <div class="score-ring"><span>78%</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features section-pad" id="features">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Core features</p>
+          <h2>Everything students need to stay organized</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24"><path d="M7 3v3m10-3v3M4.5 9h15M6 5h12a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/><path d="m9 14 2 2 4-5"/></svg>
+            </div>
+            <div>
+              <h3>Smart Deadline Tracking</h3>
+              <p>Never miss an assignment. Sync deadlines from all your sources and track every due date in one place.</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3m6.36-15.36-2.12 2.12M7.76 16.24l-2.12 2.12M21 12h-3M6 12H3m15.36 6.36-2.12-2.12M7.76 7.76 5.64 5.64"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <div>
+              <h3>AI Study Plans</h3>
+              <p>Get a personalized plan that adapts to your unique learning pace, workload, and deadlines.</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24"><path d="M4 19h16M7 16v-5m5 5V7m5 9v-8"/><path d="m7 11 5-4 5 1"/></svg>
+            </div>
+            <div>
+              <h3>Progress Dashboard</h3>
+              <p>Visualize your achievements with intuitive progress charts and a comprehensive academic overview.</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Z"/><path d="M10 21h4"/></svg>
+            </div>
+            <div>
+              <h3>Focus Reminders</h3>
+              <p>Stay on track with intelligent, timely notifications and focused study session prompts.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="workflow section-pad" id="workflow">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Simple workflow</p>
+          <h2>How It Works</h2>
+        </div>
+        <div class="steps">
+          <article class="step-card reveal">
+            <div class="step-icon">📖</div>
+            <h3>Step 1: Add your classes</h3>
+            <p>Import courses, assignments, exam dates, and weekly responsibilities.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-icon">🎯</div>
+            <h3>Step 2: Set your goals</h3>
+            <p>Tell AtlasMind what you want to improve and how much time you have.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-icon">🪄</div>
+            <h3>Step 3: Let AI build your weekly plan</h3>
+            <p>Receive a clear schedule with priorities, focus blocks, and reminders.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="reviews section-pad" id="reviews">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Student results</p>
+          <h2>Trusted by over 50,000 students worldwide</h2>
+        </div>
+        <div class="review-row">
+          <article class="review-card reveal">
+            <div class="stars" aria-label="5 star rating">★★★★★</div>
+            <p>“Saved my semester. I finally feel in control.”</p>
+            <div class="review-person"><span>MJ</span><strong>Maya J.</strong></div>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars" aria-label="5 star rating">★★★★★</div>
+            <p>“It is so much easier to stay organized.”</p>
+            <div class="review-person"><span>LK</span><strong>Leo K.</strong></div>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars" aria-label="5 star rating">★★★★★</div>
+            <p>“The AI plans are spot on. Helped me ace my finals.”</p>
+            <div class="review-person"><span>AP</span><strong>Ava P.</strong></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pricing section-pad" id="pricing">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Flexible plans</p>
+          <h2>Pricing Plans</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <h3>Free Plan</h3>
+            <p class="price-subtitle">Essential for getting started</p>
+            <ul>
+              <li>Basic task tracking</li>
+              <li>1 calendar sync</li>
+              <li>Limited AI tips</li>
+            </ul>
+            <p class="price"><span>$0</span>/month</p>
+            <a class="btn btn-muted" href="#top">Current Plan</a>
+          </article>
+
+          <article class="price-card featured reveal">
+            <div class="ribbon">Most popular</div>
+            <h3>Pro Plan</h3>
+            <p class="price-subtitle">Maximize your potential</p>
+            <ul>
+              <li>All features in Free</li>
+              <li>Unlimited AI study plans</li>
+              <li>Deep progress insights</li>
+              <li>Priority support</li>
+            </ul>
+            <p class="price"><span>$9.99</span>/month or <strong>$99/year</strong></p>
+            <a class="btn btn-primary full" href="#top">Get Pro</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="final-cta section-pad">
+        <div class="cta-card glass-card reveal">
+          <h2>Ready to plan your best semester?</h2>
+          <p>Build a smarter routine, reduce stress, and turn academic goals into daily action.</p>
+          <a class="btn btn-primary" href="#top">Create Your Study Plan</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M14.8 4.4c-3.2 0-5.8 2.4-6 5.5A5.9 5.9 0 0 0 4 15.7c0 2.3 1.3 4.4 3.2 5.4.3 3 2.9 5.3 6 5.3 1.4 0 2.7-.5 3.8-1.3a6.1 6.1 0 0 0 9.8-4.9c1.9-1 3.2-3 3.2-5.4 0-3-2.2-5.5-5-6A6 6 0 0 0 19.3 4a5.8 5.8 0 0 0-4.5.4Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          </span>
+          <span>AtlasMind</span>
+        </a>
+        <p>Empowering students to achieve academic balance with intelligent planning.</p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#top">About</a>
+          <a href="#top">Careers</a>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <a href="#top">FAQs</a>
+          <a href="#top">Contact</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="#top">Privacy</a>
+          <a href="#top">Terms</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
